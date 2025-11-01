@@ -1,0 +1,3 @@
+IGUI_RU = {
+    IGUI_TradingUI_AnonymousPlayer = "ètot tchelovièk"
+}

@@ -1,0 +1,3 @@
+ContextMenu_EN = {
+    ContextMenu_Trade = "Trade with the person",
+}

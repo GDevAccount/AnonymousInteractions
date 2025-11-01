@@ -1,0 +1,13 @@
+IGUI_FR = {
+    IGUI_TradingUI_AddedItem = "La personne a ajouté %2 à son offre.",
+    IGUI_TradingUI_ClosedTrade = "La personne a fermé sa fenêtre de marchandage.",
+    IGUI_TradingUI_HisOffer = "Offre de la personne",
+    IGUI_TradingUI_OtherPlayerSealedOffer = "La personne a scellé son offre",
+    IGUI_TradingUI_OtherPlayerUnSealedOffer = "La personne a rouvert son offre",
+    IGUI_TradingUI_RefusedTrade = "La personne a refusé de marchander avec vous.",
+    IGUI_TradingUI_RemovedItem = "La personne a retiré %2 de son offre.",
+    IGUI_TradingUI_RequestTrade = "Quelqu'un veut marchander avec vous, accepter ?",
+    IGUI_TradingUI_TooFarAway = "Vous êtes trop loin de la personne !",
+    IGUI_TradingUI_WaitingAnswer = "En attente de la réponse de la personne.",
+    IGUI_ISTradingUIHistorical_Title = "Log de marchandage de la personne.",
+}

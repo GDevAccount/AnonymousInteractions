@@ -1,0 +1,13 @@
+IGUI_ES = {
+    IGUI_TradingUI_RequestTrade = "La persona quiere comerciar contigo, ¿aceptas?",
+    IGUI_TradingUI_WaitingAnswer = "Esperando la respuesta de la persona.",
+    IGUI_TradingUI_RefusedTrade = "La persona se negó a comerciar contigo.",
+    IGUI_TradingUI_HisOffer = "Oferta de la persona",
+    IGUI_TradingUI_ClosedTrade = "La persona cerró su interfaz de comercio.",
+    IGUI_TradingUI_AddedItem = "La persona añadió %2 a su oferta.",
+    IGUI_TradingUI_RemovedItem = "La persona eliminó %2 de su oferta.",
+    IGUI_TradingUI_OtherPlayerSealedOffer = "La persona cerró su oferta",
+    IGUI_TradingUI_OtherPlayerUnSealedOffer = "La persona abrió su oferta",
+    IGUI_ISTradingUIHistorical_Title = "Registro de operaciones de la persona",
+    IGUI_TradingUI_TooFarAway = "¡Estás muy lejos de la persona!",
+}

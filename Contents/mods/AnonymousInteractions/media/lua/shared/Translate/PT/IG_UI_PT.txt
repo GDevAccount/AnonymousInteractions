@@ -1,0 +1,3 @@
+IGUI_PT = {
+    IGUI_TradingUI_AnonymousPlayer = "a pessoa
+}

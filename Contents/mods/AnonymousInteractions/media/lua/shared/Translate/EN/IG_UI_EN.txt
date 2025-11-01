@@ -1,0 +1,13 @@
+IGUI_EN = {
+    IGUI_TradingUI_RequestTrade = "The person wants to trade with you, accept?",
+    IGUI_TradingUI_WaitingAnswer = "Waiting for the person's answer.",
+    IGUI_TradingUI_RefusedTrade = "The person refused to trade with you.",
+    IGUI_TradingUI_HisOffer = "The person's offer",
+    IGUI_TradingUI_ClosedTrade = "The person closed their tradingUI window.",
+    IGUI_TradingUI_AddedItem = "The person added %2 to their offer.",
+    IGUI_TradingUI_RemovedItem = "The person removed %2 from their offer.",
+    IGUI_TradingUI_OtherPlayerSealedOffer = "The person sealed their offer",
+    IGUI_TradingUI_OtherPlayerUnSealedOffer = "The person unsealed their offer",
+    IGUI_ISTradingUIHistorical_Title = "The person's trade log",
+    IGUI_TradingUI_TooFarAway = "You're too far away from the person !",
+}
